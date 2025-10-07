@@ -1,0 +1,121 @@
+{
+  "heading": "Miscellaneous Tenses",
+  "topics": [
+    {
+      "heading": "Miscellaneous Tenses",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Transform <i>“She had finished her work before sunset”</i> into the <b>future continuous tense.</b>",
+    "options": [
+      "She will be finishing her work before sunset.",
+      "She will finish her work before sunset.",
+      "She has finished her work before sunset.",
+      "She was finishing her work before sunset."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following is the correct transformation of <i>“By next month, they will have been travelling for two years”</i> into the <b>simple present tense?</b>",
+    "options": [
+      "They are travelling for two years.",
+      "They travel for two years.",
+      "They have travelled for two years.",
+      "They travel every year."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Transform <i>“He was reading a book all evening”</i> into the <b>future perfect tense.</b>",
+    "options": [
+      "He will be reading a book all evening.",
+      "He had read a book all evening.",
+      "He will have read a book all evening.",
+      "He reads a book all evening."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Which is the correct transformation of <i>“She will be singing at the concert”</i> into the <b>past perfect continuous tense?</b>",
+    "options": [
+      "She had been singing at the concert.",
+      "She sang at the concert.",
+      "She has been singing at the concert.",
+      "She was singing at the concert."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Transform <i>“By tomorrow, I will have completed the task”</i> into the <b>simple past tense.</b>",
+    "options": [
+      "I have completed the task.",
+      "I was completing the task.",
+      "I will complete the task.",
+      "I completed the task."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "Transform <i>“They built a new house last year”</i> into the <b>future perfect tense.</b>",
+    "options": [
+      "They have built a new house.",
+      "They will have built a new house.",
+      "They will build a new house.",
+      "They had built a new house."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Which of the following is the correct transformation of <i>“She is running to school”</i> into the <b>simple past tense?</b>",
+    "options": [
+      "She was running to school.",
+      "She has run to school.",
+      "She ran to school.",
+      "She will run to school."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Transform <i>“He will be writing letters all afternoon”</i> into the <b>past perfect tense.</b>",
+    "options": [
+      "He was writing letters all afternoon.",
+      "He has written letters all afternoon.",
+      "He will have written letters all afternoon.",
+      "He had written letters all afternoon."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Which sentence is the correct transformation of <i>“I have completed the assignment”</i> into the <b>future continuous tense?</b>",
+    "options": [
+      "I will complete the assignment.",
+      "I will have completed the assignment.",
+      "I will be completing the assignment.",
+      "I had completed the assignment."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Transform <i>“She was not reading the book”</i> into the <b>future perfect continuous tense.</b>",
+    "options": [
+      "She will not have been reading the book.",
+      "She has not been reading the book.",
+      "She had not been reading the book.",
+      "She will not read the book."
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
